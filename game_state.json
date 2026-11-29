@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "game_day": 201,
+  "game_day": 202,
   "start_date": "2026-05-12",
-  "last_update": "2026-11-29T01:29:50.680651",
+  "last_update": "2026-11-29T13:41:07.826768",
   "status": "active",
   "admin": {
     "game_speed": 1,
@@ -20,10 +20,10 @@
     "auction": []
   },
   "daily_mission": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "level": 1,
-    "cipher": "1-18-13-25",
-    "answer": "ARMY",
+    "cipher": "14-1-22-25",
+    "answer": "NAVY",
     "hint": "🔢 عدد به حرف (A=1, B=2, ...)",
     "method": "number_to_letter",
     "solved_by": []
