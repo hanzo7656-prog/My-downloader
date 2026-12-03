@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "game_day": 204,
+  "game_day": 205,
   "start_date": "2026-05-12",
-  "last_update": "2026-12-02T16:20:00.138245",
+  "last_update": "2026-12-03T04:09:24.469867",
   "status": "active",
   "admin": {
     "game_speed": 1,
@@ -20,10 +20,10 @@
     "auction": []
   },
   "daily_mission": {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "level": 1,
-    "cipher": "4-5-6-5-14-4",
-    "answer": "DEFEND",
+    "cipher": "19-20-5-1-12-20-8",
+    "answer": "STEALTH",
     "hint": "🔢 عدد به حرف (A=1, B=2, ...)",
     "method": "number_to_letter",
     "solved_by": []
