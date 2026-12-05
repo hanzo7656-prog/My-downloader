@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "game_day": 206,
+  "game_day": 207,
   "start_date": "2026-05-12",
-  "last_update": "2026-12-05T02:35:27.149543",
+  "last_update": "2026-12-05T13:38:38.067109",
   "status": "active",
   "admin": {
     "game_speed": 1,
@@ -20,12 +20,12 @@
     "auction": []
   },
   "daily_mission": {
-    "date": "2026-12-04",
-    "level": 1,
-    "cipher": "6-9-7-8-20-5-18",
-    "answer": "FIGHTER",
-    "hint": "🔢 عدد به حرف (A=1, B=2, ...)",
-    "method": "number_to_letter",
+    "date": "2026-12-05",
+    "level": 2,
+    "cipher": "DNEFED",
+    "answer": "DEFEND",
+    "hint": "🔄 کلمه برعکس شده است",
+    "method": "reverse",
     "solved_by": []
   },
   "last_disaster_time": null,
