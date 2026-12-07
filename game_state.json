@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "game_day": 208,
+  "game_day": 209,
   "start_date": "2026-05-12",
-  "last_update": "2026-12-07T01:58:25.280109",
+  "last_update": "2026-12-07T16:00:13.857593",
   "status": "active",
   "admin": {
     "game_speed": 1,
@@ -20,10 +20,10 @@
     "auction": []
   },
   "daily_mission": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "level": 3,
-    "cipher": "BUUBDL",
-    "answer": "ATTACK",
+    "cipher": "NJTTJMF",
+    "answer": "MISSILE",
     "hint": "➕ هر حرف یک مرحله جلوتر است (A→B)",
     "method": "caesar",
     "solved_by": []
