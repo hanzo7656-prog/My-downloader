@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "game_day": 211,
+  "game_day": 212,
   "start_date": "2026-05-12",
-  "last_update": "2026-12-10T08:58:07.836740",
+  "last_update": "2026-12-10T20:01:09.421736",
   "status": "active",
   "admin": {
     "game_speed": 1,
@@ -20,12 +20,12 @@
     "auction": []
   },
   "daily_mission": {
-    "date": "2026-12-09",
-    "level": 2,
-    "cipher": "KСАТТА",
-    "answer": "ATTACK",
-    "hint": "🔄 کلمه برعکس شده است",
-    "method": "reverse",
+    "date": "2026-12-10",
+    "level": 3,
+    "cipher": "NJTTJMF",
+    "answer": "MISSILE",
+    "hint": "➕ هر حرف یک مرحله جلوتر است (A→B)",
+    "method": "caesar",
     "solved_by": []
   },
   "last_disaster_time": null,
