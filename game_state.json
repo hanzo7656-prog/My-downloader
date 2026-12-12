@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "game_day": 213,
+  "game_day": 214,
   "start_date": "2026-05-12",
-  "last_update": "2026-12-12T10:41:01.070626",
+  "last_update": "2026-12-12T19:58:03.070182",
   "status": "active",
   "admin": {
     "game_speed": 1,
@@ -20,12 +20,12 @@
     "auction": []
   },
   "daily_mission": {
-    "date": "2026-12-11",
-    "level": 1,
-    "cipher": "4-5-6-5-14-4",
-    "answer": "DEFEND",
-    "hint": "🔢 عدد به حرف (A=1, B=2, ...)",
-    "method": "number_to_letter",
+    "date": "2026-12-12",
+    "level": 2,
+    "cipher": "REBMOB",
+    "answer": "BOMBER",
+    "hint": "🔄 کلمه برعکس شده است",
+    "method": "reverse",
     "solved_by": []
   },
   "last_disaster_time": null,
