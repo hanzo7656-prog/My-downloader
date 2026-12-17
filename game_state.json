@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "game_day": 218,
+  "game_day": 219,
   "start_date": "2026-05-12",
-  "last_update": "2026-12-17T01:31:26.675118",
+  "last_update": "2026-12-17T11:11:14.080133",
   "status": "active",
   "admin": {
     "game_speed": 1,
@@ -20,12 +20,12 @@
     "auction": []
   },
   "daily_mission": {
-    "date": "2026-12-16",
-    "level": 3,
-    "cipher": "GJHIUFS",
-    "answer": "FIGHTER",
-    "hint": "➕ هر حرف یک مرحله جلوتر است (A→B)",
-    "method": "caesar",
+    "date": "2026-12-17",
+    "level": 2,
+    "cipher": "YVAN",
+    "answer": "NAVY",
+    "hint": "🔄 کلمه برعکس شده است",
+    "method": "reverse",
     "solved_by": []
   },
   "last_disaster_time": null,
