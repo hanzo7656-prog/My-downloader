@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "game_day": 220,
+  "game_day": 221,
   "start_date": "2026-05-12",
-  "last_update": "2026-12-18T23:49:22.249727",
+  "last_update": "2026-12-19T10:14:49.885974",
   "status": "active",
   "admin": {
     "game_speed": 1,
@@ -20,12 +20,12 @@
     "auction": []
   },
   "daily_mission": {
-    "date": "2026-12-18",
-    "level": 2,
-    "cipher": "REBMOB",
-    "answer": "BOMBER",
-    "hint": "🔄 کلمه برعکس شده است",
-    "method": "reverse",
+    "date": "2026-12-19",
+    "level": 3,
+    "cipher": "BSNZ",
+    "answer": "ARMY",
+    "hint": "➕ هر حرف یک مرحله جلوتر است (A→B)",
+    "method": "caesar",
     "solved_by": []
   },
   "last_disaster_time": null,
