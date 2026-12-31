@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "game_day": 232,
+  "game_day": 233,
   "start_date": "2026-05-12",
-  "last_update": "2026-12-31T01:14:27.862383",
+  "last_update": "2026-12-31T12:37:59.507867",
   "status": "active",
   "admin": {
     "game_speed": 1,
@@ -20,12 +20,12 @@
     "auction": []
   },
   "daily_mission": {
-    "date": "2026-12-30",
-    "level": 1,
-    "cipher": "1-18-13-25",
-    "answer": "ARMY",
-    "hint": "🔢 عدد به حرف (A=1, B=2, ...)",
-    "method": "number_to_letter",
+    "date": "2026-12-31",
+    "level": 3,
+    "cipher": "IFMMP",
+    "answer": "HELLO",
+    "hint": "➕ هر حرف یک مرحله جلوتر است (A→B)",
+    "method": "caesar",
     "solved_by": []
   },
   "last_disaster_time": null,
